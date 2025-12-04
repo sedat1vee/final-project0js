@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Click Game</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Mini-game: Catch the Dots</h2>
+
+      <label
+        >Targets:
+        <select id="targetCount">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option selected>5</option>
+        </select>
+      </label>
+
+      <label
+        >Lives:
+        <select id="lifeCount">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option selected>5</option>
+        </select>
+      </label>
+
+      <p>Time: <span id="time">30</span> sec</p>
+      <p>Score: <span id="score">0</span></p>
+      <p>Lives: <span id="lives">5</span></p>
+
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+
+      <div id="gameArea"></div>
+
+      <h3 id="result"></h3>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
